@@ -1,0 +1,21 @@
+{
+  "name": "VK Video Portal",
+  "version": 1,
+  "items": [
+    {
+      "title": "VK Video (Asosiy)",
+      "type": "web",
+      "url": "https://vk.com/video"
+    },
+    {
+      "title": "VK Live",
+      "type": "web",
+      "url": "https://vk.com/live"
+    },
+    {
+      "title": "Sport Videolar",
+      "type": "web",
+      "url": "https://vk.com/video?section=sport"
+    }
+  ]
+}
